@@ -1,0 +1,206 @@
+[
+  {
+    "ContainingType": "TrainingProject.Controllers.AdminController",
+    "Method": "GetProfileData",
+    "RelativePath": "api/Admin/GEtAdminProfileData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplicationWithDB.Controllers.StudentController",
+    "Method": "CreateStudent",
+    "RelativePath": "api/CreateStudent",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "student",
+        "Type": "TrainingProject.Models.Student",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingProject.Controllers.TechnologyController",
+    "Method": "CreateTechnology",
+    "RelativePath": "api/CreateTechnology",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "technology",
+        "Type": "TrainingProject.Models.Technology",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplicationWithDB.Controllers.StudentController",
+    "Method": "DeleteStudent",
+    "RelativePath": "api/DeleteStudent",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingProject.Controllers.TechnologyController",
+    "Method": "DeleteTechnology",
+    "RelativePath": "api/DeleteTechnology",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingProject.Controllers.EmployeeController",
+    "Method": "GetProfileData",
+    "RelativePath": "api/Employee/GEtEmployeeProfileData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplicationWithDB.Controllers.StudentController",
+    "Method": "GetAllStudent",
+    "RelativePath": "api/GetAllStudent",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingProject.Controllers.TechnologyController",
+    "Method": "GetAllTechnologies",
+    "RelativePath": "api/GetAllTechnologies",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingProject.Controllers.InterviewQuestionsController",
+    "Method": "GetQuestionsByTechnology",
+    "RelativePath": "api/InterviewQuestions/GetQuestionsByTechnology/{technologyId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "technologyId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingProject.Controllers.LoginController",
+    "Method": "Login",
+    "RelativePath": "api/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TrainingProject.Controllers.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingProject.Controllers.ManagerController",
+    "Method": "GetProfileData",
+    "RelativePath": "api/Manager/GEtManagerProfileData",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingProject.Controllers.ProfileController",
+    "Method": "GetProfile",
+    "RelativePath": "api/Profile/GetProfile",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingProject.Controllers.RegistrationController",
+    "Method": "Signup",
+    "RelativePath": "api/Signup",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "registration",
+        "Type": "Registration",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApplicationWithDB.Controllers.StudentController",
+    "Method": "UpdateStudent",
+    "RelativePath": "api/UpdateStudent",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "student",
+        "Type": "TrainingProject.Models.Student",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingProject.Controllers.TechnologyController",
+    "Method": "UpdateTechnology",
+    "RelativePath": "api/UpdateTechnology",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "technology",
+        "Type": "TrainingProject.Models.Technology",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
