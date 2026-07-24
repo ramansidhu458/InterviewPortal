@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\TrainingProject\\TrainingProject.csproj": {}
+    "D:\\InterviewPortal\\TrainingProject\\TrainingProject.csproj": {}
   },
   "projects": {
-    "D:\\TrainingProject\\TrainingProject.csproj": {
+    "D:\\InterviewPortal\\TrainingProject\\TrainingProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\TrainingProject\\TrainingProject.csproj",
+        "projectUniqueName": "D:\\InterviewPortal\\TrainingProject\\TrainingProject.csproj",
         "projectName": "TrainingProject",
-        "projectPath": "D:\\TrainingProject\\TrainingProject.csproj",
+        "projectPath": "D:\\InterviewPortal\\TrainingProject\\TrainingProject.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "D:\\TrainingProject\\obj\\",
+        "outputPath": "D:\\InterviewPortal\\TrainingProject\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

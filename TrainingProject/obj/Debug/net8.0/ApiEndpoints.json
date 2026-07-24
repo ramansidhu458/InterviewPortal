@@ -202,5 +202,21 @@
       }
     ],
     "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainingProject.Controllers.ResumeInterviewController",
+    "Method": "AnalyzeResume",
+    "RelativePath": "ResumeInterview/analyze",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "resume",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
   }
 ]

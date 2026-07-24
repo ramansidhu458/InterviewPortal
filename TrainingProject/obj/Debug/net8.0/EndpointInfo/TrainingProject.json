@@ -138,6 +138,38 @@
         }
       }
     },
+    "/ResumeInterview/analyze": {
+      "post": {
+        "tags": [
+          "ResumeInterview"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "resume": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "resume": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/GetAllStudent": {
       "get": {
         "tags": [
